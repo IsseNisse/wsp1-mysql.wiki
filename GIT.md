@@ -1,6 +1,7 @@
 # Kommandon 
 
-GIT 
+GIT
+ 
 * clone URL 
 * commit -m "commit message"
 * push 
