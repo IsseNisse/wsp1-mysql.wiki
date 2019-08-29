@@ -4,6 +4,17 @@
 
 	 * cd /etc/apache2/
 	 * sudo a2enmod userdir
+
+## Ändra i mods-avaiable
+
+	 * cd /etc/apache2/mods-avaiable
+
+När i den mappen skriv
+
+	 * sudo nano php7.2.conf
+
+Kommentera med # från <IfModule mod_userdir.c> tills slutet a filen
+
 	 
 ## PHP
 
@@ -14,3 +25,4 @@ Gå till public_html
 I den ska det skrivas 
 
 	 * <?php info(); ?>
+
